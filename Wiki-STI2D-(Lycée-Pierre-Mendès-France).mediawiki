@@ -1,0 +1,26 @@
+La STI2D du Lycée Pierre Mendès France est une filière extrèmement particulière.
+== Première STI2D ==
+
+=== Spécialités ===
+
+==== I2D ====
+
+La matière '''I2D''' en première est un mélange de d'électricité et de mécanique. I2D signifie "Ingénieurie et Dévellopement Durable". Durant les cours on y apprend les bases d'éclectricité, les languages binaires et hexadécimal et le cablâge et les bases de l'électronique.
+
+==== IT ====
+
+La matière '''IT''' en première consiste à appliquer des techniques de conception, programmation, et réalisation. IT signifie "Innovation technologique". Durant les cours on y fait des projets que l'on doit présenter à la fin de l'année qui nous permet de manipuler des logiciel comme SolidWorks ou du programmer en C++ sur des cartes Arduino.
+
+==== Maths Physique-Chimie ====
+
+Les deux spécialités Maths Physique-Chimie sont basées sur les enseignements techniques
+
+=== Matières Générales ===
+
+==== Français ====
+
+En première STI2D, il y a moins d'heures de '''français''' qu'en première générale, l'épreuve anticipée du BAC de français se déroule de manière différente avec une épreuve écrite comportant un sujet de contraction et un essai à rediger ou un commentaire de texte avec problématique donnée.
+
+==== Autres Matères ====
+
+Les autres matières ne sont pas bien différentes, cependant il y a moins d'heures que les généraux à causes de spécialités (I2D, IT, Maths et Physique-Chimie).
