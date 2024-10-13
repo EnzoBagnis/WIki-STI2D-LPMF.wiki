@@ -24,3 +24,8 @@ En première STI2D, il y a moins d'heures de '''français''' qu'en première gé
 ==== Autres Matères ====
 
 Les autres matières ne sont pas bien différentes, cependant il y a moins d'heures que les généraux à causes de spécialités (I2D, IT, Maths et Physique-Chimie).
+
+
+<imagemap>
+[[Fichier:https://github.com/EnzoBagnis/WIki-STI2D-LPMF/blob/main/ProjetsChoix-1.png|link=https://sites.google.com/site/sinlpmf/projets-et-grand-oral?authuser=0]]
+</imagemap>
