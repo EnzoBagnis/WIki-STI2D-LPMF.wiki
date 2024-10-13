@@ -79,16 +79,16 @@ Les autres matières ne sont pas bien différentes, cependant il y a moins d'heu
 
 == Les Projets ==
 
-[[ProjetsChoix-1.png|link=https://sites.google.com/site/sinlpmf/projets-et-grand-oral?authuser=0]]
+[[https://github.com/EnzoBagnis/WIki-STI2D-LPMF/blob/main/ProjetsChoix-1.png|50px]]
 ==Les Profs==
 
 {| class="wikitable" style="margin:auto"
 |-
 ! Nom !! Matières !! Année
 |-
-| Mr Perez2I2D||Spé ITEC||Terminale
+| Mr Perez|| 2I2D, Spé ITEC||Terminale
 |-
-|Mr Sarcouff2I2D||Spé SIN, IT||Première, Terminale
+|Mr Sarcouff||2I2D, Spé SIN, IT||Première, Terminale
 |-
 |Mr Vigouroux||I2D||Première
 |-
